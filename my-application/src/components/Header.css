@@ -1,0 +1,29 @@
+.header {
+  background-color: var(--cor-ifpr-verde); /* Fundo do cabeçalho em verde */
+  color: white;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 5px;
+}
+
+.nav a:hover {
+  color: var(--cor-ifpr-vermelho); /* Efeito hover em vermelho */
+  border-bottom: 2px solid var(--cor-ifpr-vermelho);
+}

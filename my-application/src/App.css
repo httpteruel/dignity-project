@@ -1,0 +1,32 @@
+:root {
+  --cor-ifpr-verde: #007f3f; /* Verde principal do IFPR */
+  --cor-ifpr-vermelho: #c00000; /* Vermelho para destaque */
+  --cor-ifpr-branco: #ffffff; /* Branco */
+  --cor-texto-escuro: #333;
+  --cor-fundo-claro: #f4f4f4; /* Mantenha o fundo claro para legibilidade */
+}
+
+/* O restante do App.css permanece o mesmo */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--cor-fundo-claro);
+  color: var(--cor-texto-escuro);
+}
+
+.secao {
+  padding: 60px 20px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+h2 {
+  color: var(--cor-ifpr-verde); /* Títulos agora em verde */
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.5em;
+  border-bottom: 2px solid var(--cor-ifpr-vermelho); /* Linha de destaque em vermelho */
+  display: inline-block;
+  padding-bottom: 5px;
+}

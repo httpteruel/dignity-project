@@ -1,0 +1,11 @@
+/* Estilos para o container do carrossel */
+.carousel-container {
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+/* Ajustes para a navegação do carrossel */
+.carousel .slide .legend {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+}
